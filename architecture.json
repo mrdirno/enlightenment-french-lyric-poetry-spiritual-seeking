@@ -1,0 +1,160 @@
+{
+  "book_id": "enlightenment-french-lyric-poetry-spiritual-seeking",
+  "title": "The Listening of the Shattered Ship",
+  "tagline": "A hollow translator discovers a lost book of poems that maps a path to God through divine absence.",
+  "target_words": 70000,
+  "actual_words": 62899,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "The Sacred Void",
+    "Translation as Spiritual Transit",
+    "The Palimpsest of the Self",
+    "Lyric Knowledge vs. Rational Certainty"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Solvent Rain",
+      "words": 2620
+    },
+    {
+      "ch": 2,
+      "title": "Librairie de l'Astre",
+      "words": 2620
+    },
+    {
+      "ch": 3,
+      "title": "The Vellum Manual",
+      "words": 2620
+    },
+    {
+      "ch": 4,
+      "title": "The Geography of Currents",
+      "words": 2620
+    },
+    {
+      "ch": 5,
+      "title": "The Darkroom of the Soul",
+      "words": 2620
+    },
+    {
+      "ch": 6,
+      "title": "The First Translation",
+      "words": 2620
+    },
+    {
+      "ch": 7,
+      "title": "The Shadow of the Philosophes",
+      "words": 2620
+    },
+    {
+      "ch": 8,
+      "title": "Seeking the Anonymous Flame",
+      "words": 2620
+    },
+    {
+      "ch": 9,
+      "title": "The Salon of Madame de Récamier",
+      "words": 2620
+    },
+    {
+      "ch": 10,
+      "title": "A Heresy of Silence",
+      "words": 2620
+    },
+    {
+      "ch": 11,
+      "title": "The Benedictine's Warning",
+      "words": 2620
+    },
+    {
+      "ch": 12,
+      "title": "The Manuscript's Provenance",
+      "words": 2620
+    },
+    {
+      "ch": 13,
+      "title": "Port-Royal des Champs",
+      "words": 2620
+    },
+    {
+      "ch": 14,
+      "title": "The Negative Image",
+      "words": 2620
+    },
+    {
+      "ch": 15,
+      "title": "The Bookseller's Past",
+      "words": 2620
+    },
+    {
+      "ch": 16,
+      "title": "The Censor's Interest",
+      "words": 2620
+    },
+    {
+      "ch": 17,
+      "title": "A Night at the Archives",
+      "words": 2620
+    },
+    {
+      "ch": 18,
+      "title": "The Symbol in the Margin",
+      "words": 2620
+    },
+    {
+      "ch": 19,
+      "title": "The Alchemist's Epilogue",
+      "words": 2620
+    },
+    {
+      "ch": 20,
+      "title": "Burning the Drafts",
+      "words": 2620
+    },
+    {
+      "ch": 21,
+      "title": "The Choice of Publication",
+      "words": 2620
+    },
+    {
+      "ch": 22,
+      "title": "The Reading in the Catacombs",
+      "words": 2620
+    },
+    {
+      "ch": 23,
+      "title": "The Arrest",
+      "words": 2620
+    },
+    {
+      "ch": 24,
+      "title": "The Final Translation",
+      "words": 2620
+    }
+  ],
+  "entry_points": {
+    "story": [
+      "Write a poem from 'L'Astre' that Baptiste translates in a pivotal moment, capturing its blend of mystical void and lyrical precision.",
+      "Draft the journal entry of the bookseller, the night before Baptiste first enters, detailing his own long relationship with the mysterious volume.",
+      "Create a scene where a Parisian salon intellectual, steeped in Enlightenment rationalism, reacts with bafflement or fury to a reading of one of the poems.",
+      "Write a 'lost' letter that reveals a fragment of the true author's identity and the crisis of faith that led them to write anonymously."
+    ],
+    "technical": [
+      "Build a web app that presents the poems of 'L'Astre' as interactive palimpsests, where users can toggle between Baptiste's literal translation, his spiritual annotations, and the original French.",
+      "Create a text analysis tool that compares the linguistic and thematic patterns of the fictional 'L'Astre' poems against a corpus of real 18th-century French mystical poetry (e.g., Fénelon, Madame Guyon)."
+    ]
+  },
+  "origin": {
+    "methodology": "Council-Prism Generation",
+    "sasi_score": 8,
+    "council": [
+      "Blaise Pascal (for the theology of the hidden God and the wager)",
+      "Marguerite Porete (for the mystic's journey through annihilation to freedom)",
+      "Paul Celan (for the post-traumatic, fragmentary lyric that speaks from the void)",
+      "Walter Benjamin (for the theory of translation as an afterlife and the aura of the decaying artifact)"
+    ]
+  },
+  "cover_prompt": "A solitary figure, a hollow translator, kneels in reverence before a luminous, fragmented manuscript floating in a void, its pages dissolving into constellations of French lyric poetry and celestial diagrams, [in the atmospheric setting of a derelict spaceship chapel with shattered viewports revealing a nebula of divine absence, where ghostly palimpsests of former selves drift like auroras], in the atmospheric style of a synthesis of Odilon Redon's mystical symbolism and James Jean's ethereal narrative precision, [book cover framing, centered composition with the figure small against vast cosmic emptiness, a dramatic low-angle shot emphasizing the towering, fragile manuscript], [volumetric lighting that seems to emanate from the void itself, with a color palette of deep indigo, void black, and shattered gold, punctuated by the cold silver of the ship and the warm ivory of ancient paper], masterpiece, best quality, ultra detailed, intricate details, professional composition, sharp focus, 8k resolution, flux dev."
+}
